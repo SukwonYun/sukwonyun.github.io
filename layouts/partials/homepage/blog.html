@@ -1,0 +1,8 @@
+<section class="homepage-section" id="blog">
+  <h2>Blog</h2>
+  <ul>
+    {{ range .Site.Data.blog }}
+    <li>{{ .description | safeHTML }}</li>
+    {{ end }}
+  </ul>
+</section>
