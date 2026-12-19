@@ -4,8 +4,8 @@
   links: 
     - text: "Paper"
       url: "https://arxiv.org/abs/2612.08735"
-    - text: "Code (Coming Soon)"
-      # url: "https://github.com/UNITES-Lab/GoA"
+    - text: "Code"
+      url: "https://github.com/suinleelab/HARIBO"
 
 - citation: '<b>Sukwon Yun</b>, Jie Peng, Pingzhi Li, Wendong Fan, Jie Chen, James Zou, Guohao Li, Tianlong Chen, "Graph-of-Agents: A Graph-Based Framework for Multi-Agent LLM Collaboration"'
   venue: 'ICLR 2026'
